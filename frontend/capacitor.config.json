@@ -1,0 +1,12 @@
+{
+  "appId": "com.alfacotec.erpai",
+  "appName": "Alfa Cotec AI",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
