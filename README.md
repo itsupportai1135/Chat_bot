@@ -308,5 +308,4 @@ python tests/test_multilingual_qa.py --live   # Uses live LLM configured in .env
 - **DuckDB lock / `IOException`:** DuckDB allows one writer process at a time. Make sure you don't have another `uvicorn` instance or script holding `database/erp_data.duckdb` open.
 - **Phone cannot reach `http://<LAN_IP>:5173` or `:8000`:** Confirm both devices are on the same Wi-Fi, Windows Firewall allows ports `5173`/`8000` on Private networks, and both backend (`--host 0.0.0.0`) and frontend (`vite --host`) are bound to all interfaces.
 - **Ollama not responding:** Start Ollama (`ollama serve`), verify `ollama pull qwen2.5:1.5b`, or set `LLM_PROVIDER=mock` in `.env` for instant offline testing.
-#   C h a t _ b o t  
- 
+#
